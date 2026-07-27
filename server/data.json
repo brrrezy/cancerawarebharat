@@ -1,0 +1,218 @@
+{
+  "hospitals": [
+    {
+      "id": "hosp-1",
+      "name": "Tata Memorial Hospital & Cancer Center",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Dr. E Borges Road, Parel, Mumbai, Maharashtra 400012",
+      "phone": "+91 22 2417 7000",
+      "email": "partner@tmc.gov.in",
+      "password": "password123",
+      "verified": true,
+      "featured": true,
+      "accreditation": "NABH & JCI Accredited",
+      "specialties": [
+        "Radiation Oncology",
+        "Surgical Oncology",
+        "Medical Oncology",
+        "Pediatric Oncology",
+        "Immunotherapy"
+      ],
+      "facilities": [
+        "PET-CT Scan",
+        "LINAC Radiotherapy",
+        "3D Mammography",
+        "100+ Dedicated Beds",
+        "Free Screening Camp"
+      ],
+      "bedsCount": 650,
+      "freeScreeningSlots": 45,
+      "rating": 4.9,
+      "contactPerson": "Dr. Rajesh Sharma (Nodal Officer)",
+      "registrationDate": "2024-01-15"
+    },
+    {
+      "id": "hosp-2",
+      "name": "AIIMS Comprehensive Cancer Centre",
+      "city": "New Delhi",
+      "state": "Delhi NCR",
+      "address": "Ansari Nagar, New Delhi 110029",
+      "phone": "+91 11 2658 8500",
+      "email": "cancer.care@aiims.edu",
+      "password": "password123",
+      "verified": true,
+      "featured": true,
+      "accreditation": "Government Apex Institute",
+      "specialties": [
+        "Head & Neck Oncology",
+        "Gynecologic Oncology",
+        "Bone Marrow Transplant",
+        "Preventive Oncology"
+      ],
+      "facilities": [
+        "Advanced MRI & CT",
+        "Robotic Surgery",
+        "Cytopathology Lab",
+        "Free OPD Screening"
+      ],
+      "bedsCount": 400,
+      "freeScreeningSlots": 60,
+      "rating": 4.8,
+      "contactPerson": "Dr. Ananya Verma",
+      "registrationDate": "2024-02-01"
+    },
+    {
+      "id": "hosp-3",
+      "name": "Apollo Cancer Centre & Proton Therapy",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "41, Greams Road, Thousand Lights, Chennai 600006",
+      "phone": "+91 44 2829 0200",
+      "email": "care@apollocancer.com",
+      "password": "password123",
+      "verified": true,
+      "featured": true,
+      "accreditation": "JCI & NABH Accredited",
+      "specialties": [
+        "Proton Beam Therapy",
+        "CyberKnife Radiosurgery",
+        "Precision Oncology",
+        "Screening Drives"
+      ],
+      "facilities": [
+        "South Asia's 1st Proton Center",
+        "24/7 Onco Emergency",
+        "Genetic Counseling",
+        "Mammo-Van"
+      ],
+      "bedsCount": 300,
+      "freeScreeningSlots": 30,
+      "rating": 4.9,
+      "contactPerson": "Vikram Kumar (Operations)",
+      "registrationDate": "2024-03-10"
+    },
+    {
+      "id": "hosp-4",
+      "name": "Max Super Speciality Institute of Oncology",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "address": "Sector 43, Golf Course Road, Gurugram 122002",
+      "phone": "+91 124 6623 000",
+      "email": "onco@maxhealthcare.com",
+      "password": "password123",
+      "verified": true,
+      "featured": false,
+      "accreditation": "NABH Accredited",
+      "specialties": [
+        "Breast Cancer Care",
+        "Lung Cancer Unit",
+        "Gastrointestinal Oncology"
+      ],
+      "facilities": [
+        "TrueBeam STx Radiotherapy",
+        "Molecular Profiling",
+        "Daycare Chemotherapy"
+      ],
+      "bedsCount": 250,
+      "freeScreeningSlots": 20,
+      "rating": 4.7,
+      "contactPerson": "Dr. Meenakshi Sundaram",
+      "registrationDate": "2024-04-18"
+    },
+    {
+      "id": "hosp-5",
+      "name": "Regional Cancer Care & Research Center",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "KMIO Campus, Hosur Road, Bengaluru 560029",
+      "phone": "+91 80 2656 8252",
+      "email": "contact@rccrc-blr.org",
+      "password": "password123",
+      "verified": false,
+      "featured": false,
+      "accreditation": "State Nodal Center (Verification Pending)",
+      "specialties": [
+        "Cervical Cancer Screening",
+        "Oral Cancer Detection",
+        "Palliative Care"
+      ],
+      "facilities": [
+        "Community Mobile Screening",
+        "Tele-oncology",
+        "Biopsy Wing"
+      ],
+      "bedsCount": 180,
+      "freeScreeningSlots": 50,
+      "rating": 4.5,
+      "contactPerson": "Dr. Suresh Reddy",
+      "registrationDate": "2026-07-20"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-101",
+      "patientName": "Sunita Devi",
+      "age": 48,
+      "gender": "Female",
+      "phone": "+91 98765 43210",
+      "email": "sunita.d@gmail.com",
+      "city": "New Delhi",
+      "cancerType": "Breast Screening",
+      "preferredHospitalId": "hosp-2",
+      "preferredHospitalName": "AIIMS Comprehensive Cancer Centre",
+      "bookingDate": "2026-07-28",
+      "timeSlot": "10:00 AM - 12:00 PM",
+      "status": "Scheduled",
+      "notes": "First time mammography request under free screening drive.",
+      "createdAt": "2026-07-25T10:30:00Z"
+    },
+    {
+      "id": "lead-102",
+      "patientName": "Ramesh Patel",
+      "age": 56,
+      "gender": "Male",
+      "phone": "+91 99887 76655",
+      "email": "ramesh.patel@yahoo.com",
+      "city": "Mumbai",
+      "cancerType": "Oral & Head Neck Checkup",
+      "preferredHospitalId": "hosp-1",
+      "preferredHospitalName": "Tata Memorial Hospital & Cancer Center",
+      "bookingDate": "2026-07-29",
+      "timeSlot": "02:00 PM - 04:00 PM",
+      "status": "New",
+      "notes": "History of heavy tobacco use, reporting painless lesion.",
+      "createdAt": "2026-07-26T08:15:00Z"
+    },
+    {
+      "id": "lead-103",
+      "patientName": "Priya Sundaram",
+      "age": 39,
+      "gender": "Female",
+      "phone": "+91 91234 56789",
+      "email": "priya.s@outlook.com",
+      "city": "Chennai",
+      "cancerType": "Cervical Pap Smear",
+      "preferredHospitalId": "hosp-3",
+      "preferredHospitalName": "Apollo Cancer Centre & Proton Therapy",
+      "bookingDate": "2026-07-30",
+      "timeSlot": "11:00 AM - 01:00 PM",
+      "status": "Contacted",
+      "notes": "Confirmed appointment over call. Reminded about fasting guidelines.",
+      "createdAt": "2026-07-26T12:00:00Z"
+    }
+  ],
+  "admin": {
+    "email": "admin@cancerawarebharat.com",
+    "password": "adminpassword123",
+    "name": "Super Admin",
+    "role": "ADMIN"
+  },
+  "stats": {
+    "totalScreenings": 54290,
+    "activeHospitalsCount": 128,
+    "statesCovered": 28,
+    "campsOrganized": 1420,
+    "livesImpacted": 89000
+  }
+}
