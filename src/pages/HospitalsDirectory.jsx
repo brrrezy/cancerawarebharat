@@ -143,14 +143,14 @@ export default function HospitalsDirectory({ setActiveTab }) {
           ) : (
             <div className="grid-3" style={{ gap: '2.5rem' }}>
               {filteredHospitals.map((h, index) => {
-                let cardImg = "/gallery/gallery-6.jpeg";
+                let cardImg = "./gallery/gallery-6.jpeg";
                 if (h.name.includes("Tata Memorial")) cardImg = "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=1200&q=80";
                 else if (h.name.includes("AIIMS")) cardImg = "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80";
                 else if (h.name.includes("Apollo")) cardImg = "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80";
                 else if (h.name.includes("Max")) cardImg = "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80";
                 else if (h.name.includes("Regional")) cardImg = "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80";
-                else if (h.name.includes("Chakrapani")) cardImg = "/gallery/gallery-9.jpeg";
-                else if (h.name.includes("Saraswati")) cardImg = "/gallery/gallery-2.jpeg";
+                else if (h.name.includes("Chakrapani")) cardImg = "./gallery/gallery-9.jpeg";
+                else if (h.name.includes("Saraswati")) cardImg = "./gallery/gallery-2.jpeg";
 
                 return (
                   <div 
@@ -165,7 +165,7 @@ export default function HospitalsDirectory({ setActiveTab }) {
                         src={cardImg} 
                         alt={h.name} 
                         style={{ width: '100%', height: '230px', objectFit: 'cover', transition: 'transform 0.5s ease', display: 'block' }} 
-                        onError={(e) => { e.target.src = '/gallery/gallery-5.jpeg'; }}
+                        onError={(e) => { e.target.src = './gallery/gallery-5.jpeg'; }}
                       />
                       <div style={{ position: 'absolute', top: '1rem', left: '1rem', backgroundColor: 'rgba(255, 255, 255, 0.92)', backdropFilter: 'blur(12px)', color: '#0F172A', padding: '0.35rem 0.85rem', borderRadius: '9999px', fontSize: '0.78rem', fontWeight: 700, border: '1px solid #E2E8F0', fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
                         {h.city} • Verified Unit

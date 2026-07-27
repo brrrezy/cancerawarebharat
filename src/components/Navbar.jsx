@@ -83,10 +83,10 @@ export default function Navbar({ activeTab, setActiveTab, openLoginModal }) {
           style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', cursor: 'pointer', flexShrink: 0 }}
         >
           <img 
-            src="/brand-logo.jpeg" 
+            src="./brand-logo.jpeg" 
             alt="Cancer Aware Bharat Logo" 
             style={{ width: '46px', height: '46px', objectFit: 'contain', borderRadius: '8px', flexShrink: 0 }} 
-            onError={(e) => { e.target.src = '/camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
+            onError={(e) => { e.target.src = './camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
           />
           <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#0F172A', letterSpacing: '-0.03em', fontFamily: 'Plus Jakarta Sans, sans-serif', whiteSpace: 'nowrap' }}>
             CANCER AWARE <span style={{ color: '#10B981' }}>BHARAT</span>

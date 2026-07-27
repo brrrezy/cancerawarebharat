@@ -20,7 +20,7 @@ export default function About({ setActiveTab }) {
     <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', paddingBottom: '6rem', color: '#334155' }}>
       {/* 1. Clean Editorial Hero Header */}
       <section style={{ padding: '6rem 0 5.5rem 0', backgroundColor: '#F8FAFC', borderBottom: '1px solid #E2E8F0', position: 'relative', overflow: 'hidden' }}>
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundImage: 'url("/hero-gallery/hero-1.jpeg")', backgroundSize: 'cover', backgroundPosition: 'center', opacity: 0.06, zIndex: 0 }}></div>
+        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundImage: 'url("./hero-gallery/hero-1.jpeg")', backgroundSize: 'cover', backgroundPosition: 'center', opacity: 0.06, zIndex: 0 }}></div>
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <motion.div 
             initial={{ opacity: 0, y: 35 }}
@@ -55,10 +55,10 @@ export default function About({ setActiveTab }) {
             >
               <div style={{ padding: '1rem', borderRadius: '32px', border: '1px solid #E2E8F0', boxShadow: '0 25px 70px rgba(15, 23, 42, 0.08)', background: '#F8FAFC', position: 'relative' }}>
                 <img 
-                  src="/dr-ajay-kumar.jpg" 
+                  src="./dr-ajay-kumar.jpg" 
                   alt="Dr. Ajay Kumar (Senior Surgical Oncologist)" 
                   style={{ width: '100%', height: '520px', objectFit: 'cover', borderRadius: '24px', display: 'block', objectPosition: 'top' }}
-                  onError={(e) => { e.target.src = '/hero-gallery/hero-4.jpeg'; }}
+                  onError={(e) => { e.target.src = './hero-gallery/hero-4.jpeg'; }}
                 />
                 <div style={{ position: 'absolute', bottom: '2rem', left: '2rem', right: '2rem', background: 'rgba(255, 255, 255, 0.92)', backdropFilter: 'blur(20px)', padding: '1.75rem', borderRadius: '20px', border: '1px solid #E2E8F0', boxShadow: '0 15px 35px rgba(15, 23, 42, 0.08)' }}>
                   <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#0F172A' }}>Dr. Ajay Kumar</div>

@@ -35,10 +35,10 @@ export default function LanguageWelcomeModal() {
       }}>
         {/* Clean Logo */}
         <img 
-          src="/brand-logo.jpeg" 
+          src="./brand-logo.jpeg" 
           alt="Cancer Aware Bharat Logo" 
           style={{ width: '68px', height: '68px', objectFit: 'contain', borderRadius: '12px', margin: '0 auto 1.5rem auto', display: 'block' }} 
-          onError={(e) => { e.target.src = '/camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
+          onError={(e) => { e.target.src = './camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
         />
 
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', backgroundColor: 'rgba(16, 185, 129, 0.1)', color: '#059669', padding: '0.4rem 0.95rem', borderRadius: '9999px', fontSize: '0.8rem', fontWeight: 700, marginBottom: '1.5rem' }}>

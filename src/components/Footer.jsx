@@ -14,10 +14,10 @@ export default function Footer({ setActiveTab }) {
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.25rem' }}>
               <img 
-                src="/brand-logo.jpeg" 
+                src="./brand-logo.jpeg" 
                 alt="Cancer Aware Bharat Logo" 
                 style={{ width: '46px', height: '46px', objectFit: 'contain', borderRadius: '8px', flexShrink: 0 }} 
-                onError={(e) => { e.target.src = '/camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
+                onError={(e) => { e.target.src = './camps-photos/WhatsApp Image 2026-07-26 at 12.34.26 PM.jpeg'; }} 
               />
               <div style={{ fontFamily: 'Plus Jakarta Sans, sans-serif', fontSize: '1.3rem', fontWeight: 900, letterSpacing: '-0.03em', color: '#0F172A' }}>
                 CANCER AWARE <span style={{ color: '#10B981' }}>BHARAT</span>

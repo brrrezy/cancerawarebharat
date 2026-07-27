@@ -16,18 +16,18 @@ export default function Gallery({ setActiveTab }) {
   ];
 
   const photos = [
-    { src: '/gallery/gallery-9.jpeg', title: 'Free Diagnostic Camp at Chakrapani Hospital', cat: 'Camps', date: '2026-07', location: 'Varanasi' },
-    { src: '/gallery/gallery-2.jpeg', title: 'Oral Cancer Preliminary Screening Queue', cat: 'Medical', date: '2026-06', location: 'Chunar, Mirzapur' },
-    { src: '/gallery/gallery-6.jpeg', title: 'Rural Awareness Session by Dr. Ajay Kumar', cat: 'Outreach', date: '2026-05', location: 'Kachhawan, Mirzapur' },
-    { src: '/hero-gallery/hero-3.jpeg', title: 'Senior Surgical Oncologist OPD Consultation', cat: 'Medical', date: '2026-07', location: 'Varanasi' },
-    { src: '/gallery/gallery-3.jpeg', title: 'Community Health Volunteers Orientation', cat: 'Volunteers', date: '2026-06', location: 'Mirzapur' },
-    { src: '/gallery/gallery-4.jpeg', title: 'Women Health & Mammography Referral Camp', cat: 'Camps', date: '2026-05', location: 'Varanasi' },
-    { src: '/gallery/gallery-5.jpeg', title: 'Tobacco Cessation & Early Warning Workshop', cat: 'Outreach', date: '2026-07', location: 'Chunar' },
-    { src: '/gallery/gallery-7.jpeg', title: 'Nodal Center Diagnostic Laboratory Tour', cat: 'Medical', date: '2026-04', location: 'Varanasi' },
-    { src: '/gallery/gallery-8.jpeg', title: 'Post-Operative Guidance & Follow-up Meet', cat: 'Volunteers', date: '2026-06', location: 'Mirzapur' },
-    { src: '/hero-gallery/hero-1.jpeg', title: 'WHO Aligned Oncology Advisory Panel Meet', cat: 'Outreach', date: '2026-07', location: 'Varanasi' },
-    { src: '/hero-gallery/hero-2.jpeg', title: 'Subsidized Primary Screening Consultation', cat: 'Camps', date: '2026-06', location: 'Kachhawan' },
-    { src: '/hero-gallery/hero-4.jpeg', title: 'Saraswati Oncology Center Medical Team', cat: 'Volunteers', date: '2026-05', location: 'Mirzapur' }
+    { src: './gallery/gallery-9.jpeg', title: 'Free Diagnostic Camp at Chakrapani Hospital', cat: 'Camps', date: '2026-07', location: 'Varanasi' },
+    { src: './gallery/gallery-2.jpeg', title: 'Oral Cancer Preliminary Screening Queue', cat: 'Medical', date: '2026-06', location: 'Chunar, Mirzapur' },
+    { src: './gallery/gallery-6.jpeg', title: 'Rural Awareness Session by Dr. Ajay Kumar', cat: 'Outreach', date: '2026-05', location: 'Kachhawan, Mirzapur' },
+    { src: './hero-gallery/hero-3.jpeg', title: 'Senior Surgical Oncologist OPD Consultation', cat: 'Medical', date: '2026-07', location: 'Varanasi' },
+    { src: './gallery/gallery-3.jpeg', title: 'Community Health Volunteers Orientation', cat: 'Volunteers', date: '2026-06', location: 'Mirzapur' },
+    { src: './gallery/gallery-4.jpeg', title: 'Women Health & Mammography Referral Camp', cat: 'Camps', date: '2026-05', location: 'Varanasi' },
+    { src: './gallery/gallery-5.jpeg', title: 'Tobacco Cessation & Early Warning Workshop', cat: 'Outreach', date: '2026-07', location: 'Chunar' },
+    { src: './gallery/gallery-7.jpeg', title: 'Nodal Center Diagnostic Laboratory Tour', cat: 'Medical', date: '2026-04', location: 'Varanasi' },
+    { src: './gallery/gallery-8.jpeg', title: 'Post-Operative Guidance & Follow-up Meet', cat: 'Volunteers', date: '2026-06', location: 'Mirzapur' },
+    { src: './hero-gallery/hero-1.jpeg', title: 'WHO Aligned Oncology Advisory Panel Meet', cat: 'Outreach', date: '2026-07', location: 'Varanasi' },
+    { src: './hero-gallery/hero-2.jpeg', title: 'Subsidized Primary Screening Consultation', cat: 'Camps', date: '2026-06', location: 'Kachhawan' },
+    { src: './hero-gallery/hero-4.jpeg', title: 'Saraswati Oncology Center Medical Team', cat: 'Volunteers', date: '2026-05', location: 'Mirzapur' }
   ];
 
   const filteredPhotos = selectedCategory === 'All' 
@@ -118,7 +118,7 @@ export default function Gallery({ setActiveTab }) {
                     src={p.src} 
                     alt={p.title} 
                     style={{ width: '100%', height: '230px', objectFit: 'cover', transition: 'transform 0.5s ease', display: 'block' }}
-                    onError={(e) => { e.target.src = '/gallery/gallery-5.jpeg'; }}
+                    onError={(e) => { e.target.src = './gallery/gallery-5.jpeg'; }}
                   />
                   <div style={{ position: 'absolute', top: '1rem', left: '1rem', backgroundColor: 'rgba(255, 255, 255, 0.92)', backdropFilter: 'blur(12px)', color: '#0F172A', padding: '0.35rem 0.85rem', borderRadius: '9999px', fontSize: '0.78rem', fontWeight: 700, border: '1px solid #E2E8F0', fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
                     {p.cat}

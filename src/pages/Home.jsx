@@ -143,10 +143,10 @@ export default function Home({ setActiveTab }) {
             >
               <div style={{ padding: '0.85rem', borderRadius: '32px', backgroundColor: '#F8FAFC', border: '1px solid #E2E8F0', boxShadow: '0 25px 60px rgba(15, 23, 42, 0.08)' }}>
                 <img 
-                  src="/hero-gallery/hero-3.jpeg" 
+                  src="./hero-gallery/hero-3.jpeg" 
                   alt="Clinical Oncology Consultation at Nodal Hospital" 
                   style={{ width: '100%', height: '480px', objectFit: 'cover', borderRadius: '24px', display: 'block' }}
-                  onError={(e) => { e.target.src = '/gallery/gallery-9.jpeg'; }}
+                  onError={(e) => { e.target.src = './gallery/gallery-9.jpeg'; }}
                 />
               </div>
             </motion.div>
@@ -373,10 +373,10 @@ export default function Home({ setActiveTab }) {
             >
               <div style={{ padding: '0.85rem', borderRadius: '32px', backgroundColor: '#FFFFFF', border: '1px solid #E2E8F0', boxShadow: '0 25px 60px rgba(15, 23, 42, 0.06)', position: 'relative' }}>
                 <img 
-                  src="/dr-ajay-kumar.jpg" 
+                  src="./dr-ajay-kumar.jpg" 
                   alt="Dr. Ajay Kumar (Senior Surgical Oncologist)" 
                   style={{ width: '100%', height: '520px', objectFit: 'cover', borderRadius: '24px', display: 'block', objectPosition: 'top' }}
-                  onError={(e) => { e.target.src = '/hero-gallery/hero-4.jpeg'; }}
+                  onError={(e) => { e.target.src = './hero-gallery/hero-4.jpeg'; }}
                 />
                 <div style={{ position: 'absolute', bottom: '2rem', left: '2rem', right: '2rem', background: 'rgba(255, 255, 255, 0.94)', backdropFilter: 'blur(20px)', padding: '1.5rem', borderRadius: '20px', border: '1px solid #E2E8F0', boxShadow: '0 10px 25px rgba(15,23,42,0.08)' }}>
                   <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#0F172A' }}>Dr. Ajay Kumar</div>
@@ -460,7 +460,7 @@ export default function Home({ setActiveTab }) {
                 address: "Bhikhari Pur, DLW Road, Varanasi 221004",
                 head: "Dr. Ajay Kumar (Senior Oncologist)",
                 status: "NABH Accredited Medical Center",
-                img: "/gallery/gallery-9.jpeg"
+                img: "./gallery/gallery-9.jpeg"
               },
               {
                 unit: "Chunar Center",
@@ -470,7 +470,7 @@ export default function Home({ setActiveTab }) {
                 address: "Kailashpur, Chunar Road, Mirzapur 231304",
                 head: "Dr. Saraswati & Nodal Team",
                 status: "Specialized Diagnostic Unit",
-                img: "/gallery/gallery-2.jpeg"
+                img: "./gallery/gallery-2.jpeg"
               },
               {
                 unit: "Kachhawan Center",
@@ -480,7 +480,7 @@ export default function Home({ setActiveTab }) {
                 address: "Kachhawan Market, Mirzapur 231501",
                 head: "Dr. Pradeep Vishwakarma",
                 status: "Primary Triage & Referral Center",
-                img: "/gallery/gallery-6.jpeg"
+                img: "./gallery/gallery-6.jpeg"
               }
             ].map((h, i) => (
               <motion.div 
